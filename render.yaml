@@ -1,0 +1,14 @@
+services:
+  - type: web
+    name: kalam-studio-backend
+    env: python
+    buildCommand: pip install -r requirements.txt
+    startCommand: uvicorn server:app --host 0.0.0.0 --port $PORT
+    rootDir: backend
+    envVars:
+      - key: DATABASE_URL
+        sync: true
+      - key: EMERGENT_LLM_KEY
+        sync: true
+      - key: CORS_ORIGINS
+        sync: true

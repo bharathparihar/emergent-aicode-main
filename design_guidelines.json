@@ -1,0 +1,147 @@
+{
+  "theme_and_archetype": {
+    "domain": "Content Generation, SEO, Spiritual & Quotes Workspace",
+    "theme": "LIGHT",
+    "archetype": "1 (Organic & Earthy)",
+    "vibe": "Grounded, editorial, warm, and highly functional. It bridges the gap between modern SaaS productivity and the calm, trust-inspiring warmth required for spiritual/devotional content.",
+    "anti_patterns": [
+      "No purple or teal gradients.",
+      "No generic 'SaaS Blue'.",
+      "No 'Inter' for headings.",
+      "No dark-mode 'hacker' aesthetics.",
+      "Avoid heavy drop shadows; use 1px borders for definition."
+    ]
+  },
+  "typography": {
+    "font_families": {
+      "headings": "'Cormorant Garamond', serif",
+      "body": "'Outfit', sans-serif",
+      "mono": "'JetBrains Mono', monospace"
+    },
+    "font_install_instructions": "Import via Google Fonts in index.html or global CSS.",
+    "hierarchy": {
+      "h1": "text-4xl sm:text-5xl lg:text-6xl font-light tracking-tight leading-none",
+      "h2": "text-2xl sm:text-3xl lg:text-4xl font-normal tracking-tight leading-tight",
+      "h3": "text-xl sm:text-2xl font-medium tracking-tight",
+      "h4": "text-lg sm:text-xl font-medium",
+      "body": "text-base font-light leading-relaxed",
+      "small_labels": "text-xs font-semibold tracking-[0.2em] uppercase",
+      "quotes": "text-2xl sm:text-3xl font-serif italic leading-snug"
+    }
+  },
+  "color_palette": {
+    "base": {
+      "background": "#FDFBF7",
+      "surface": "#F6F3EB",
+      "surface_alt": "#FFFFFF",
+      "border": "#EAE5D9",
+      "border_hover": "#D5CEBB"
+    },
+    "text": {
+      "primary": "#1A1A1A",
+      "secondary": "#4A4A4A",
+      "tertiary": "#827E76",
+      "inverse": "#FFFFFF"
+    },
+    "accent": {
+      "primary": "#C05A44",
+      "primary_hover": "#A64A36",
+      "secondary": "#2B4C3E",
+      "secondary_hover": "#1F3A2F"
+    },
+    "god_mode_accents": {
+      "trigger": "#D4AF37",
+      "surface_highlight": "#FCF9F2",
+      "text_highlight": "#B07D14"
+    },
+    "semantic": {
+      "success": "#3E6B52",
+      "warning": "#C48B31",
+      "error": "#B74134"
+    }
+  },
+  "layout_and_spacing": {
+    "spacing_scale": "Use generous spacing. Standard padding inside panels is p-8 or p-12. Avoid cramped layouts.",
+    "dashboard_layout": "Cardless architecture. Panels should rely on flat backgrounds (bg-[#F6F3EB] or bg-white) separated by 1px solid borders (border-[#EAE5D9]). No drop shadows.",
+    "grid_system": {
+      "bento_gallery": "grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6. Images must stretch to fill (h-full w-full object-cover).",
+      "dashboard_control": "grid grid-cols-1 lg:grid-cols-12 gap-8. Sidebar/Controls col-span-3, Main Workspace col-span-9."
+    },
+    "alignment": "Left-align forms, lists, and dense content. Center-align hero headings and quotes."
+  },
+  "components": {
+    "buttons": {
+      "primary": "bg-[#C05A44] text-white hover:bg-[#A64A36] px-6 py-3 rounded-none border border-transparent transition-colors duration-200",
+      "secondary": "bg-transparent text-[#1A1A1A] hover:bg-[#F6F3EB] px-6 py-3 rounded-none border border-[#EAE5D9] transition-colors duration-200",
+      "ghost": "bg-transparent text-[#4A4A4A] hover:text-[#1A1A1A] hover:bg-[#F6F3EB] px-4 py-2 rounded-none transition-colors duration-200"
+    },
+    "inputs_and_forms": {
+      "base": "w-full bg-white border border-[#EAE5D9] focus:border-[#C05A44] focus:ring-1 focus:ring-[#C05A44] rounded-none px-4 py-3 text-base text-[#1A1A1A] transition-all",
+      "labels": "text-sm font-medium text-[#4A4A4A] mb-2 block"
+    },
+    "tag_chips": {
+      "seo_keyword": "inline-flex items-center px-3 py-1 bg-[#F6F3EB] border border-[#EAE5D9] text-sm text-[#4A4A4A] hover:border-[#C05A44] hover:text-[#C05A44] transition-colors cursor-pointer rounded-full"
+    },
+    "cards_quotes_shayari": {
+      "container": "relative p-8 bg-white border border-[#EAE5D9] hover:border-[#D5CEBB] transition-colors duration-300 flex flex-col justify-between min-h-[240px]",
+      "text": "text-2xl font-serif text-[#1A1A1A] leading-snug mb-6",
+      "actions": "flex justify-end gap-2 border-t border-[#EAE5D9] pt-4 mt-auto"
+    },
+    "image_gallery_card": {
+      "container": "group relative aspect-[4/5] overflow-hidden bg-[#F6F3EB] border border-[#EAE5D9]",
+      "image": "w-full h-full object-cover transition-transform duration-700 group-hover:scale-105",
+      "overlay": "absolute inset-0 bg-gradient-to-t from-black/70 via-black/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex flex-col justify-end p-4",
+      "actions_dropdown": "absolute top-4 right-4 opacity-0 group-hover:opacity-100 transition-opacity duration-300"
+    },
+    "tabs": {
+      "list": "flex space-x-8 border-b border-[#EAE5D9] w-full",
+      "trigger": "pb-4 text-lg font-medium text-[#827E76] hover:text-[#1A1A1A] border-b-2 border-transparent data-[state=active]:border-[#C05A44] data-[state=active]:text-[#1A1A1A] transition-all bg-transparent rounded-none"
+    },
+    "god_mode_toggle": {
+      "container": "flex items-center gap-3 p-4 bg-[#FDFBF7] border border-[#D4AF37]/30 rounded-none",
+      "switch": "peer inline-flex h-6 w-11 shrink-0 cursor-pointer items-center rounded-full border-2 border-transparent transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#D4AF37] focus-visible:ring-offset-2 focus-visible:ring-offset-white disabled:cursor-not-allowed disabled:opacity-50 data-[state=checked]:bg-[#D4AF37] data-[state=unchecked]:bg-[#EAE5D9]"
+    }
+  },
+  "motion_and_interactions": {
+    "hover_states": "All interactive elements must visibly change state. Buttons darken, borders increase contrast.",
+    "transitions": "Use 'transition-all duration-300 ease-out' for smooth layout shifts. Use duration-700 for image scale on hover.",
+    "list_animations": "Staggered fade-up for quote cards and image gallery items upon generation."
+  },
+  "icons_and_assets": {
+    "library": "lucide-react",
+    "style": "Use thin stroke widths (strokeWidth={1.5}) to match the elegant serif typography."
+  },
+  "media_urls": {
+    "hero_landing": {
+      "url": "https://images.unsplash.com/photo-1499750310107-5fef28a66643?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1OTV8MHwxfHNlYXJjaHwxfHxjYWxtJTIwd29ya3NwYWNlJTIwZGVzayUyMHdyaXRpbmd8ZW58MHx8fHwxNzgxNDYyMDQwfDA&ixlib=rb-4.1.0&q=85",
+      "description": "MacBook Pro, white ceramic mug, and black smartphone on a clean wooden table. Represents a calm, focused workspace.",
+      "placement": "Landing page hero section right side or background with light gradient overlay (bg-white/40)."
+    },
+    "auth_background": {
+      "url": "https://images.unsplash.com/photo-1604782206219-3b9576575203?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NTYxOTB8MHwxfHNlYXJjaHwxfHxhYnN0cmFjdCUyMHRlcnJhY290dGElMjBtaW5pbWFsJTIwc2hhcGV8ZW58MHx8fHwxNzgxNDYyMDQwfDA&ixlib=rb-4.1.0&q=85",
+      "description": "Abstract terracotta shapes.",
+      "placement": "Background for the Google OAuth sign-in page to give it an elegant, artistic touch."
+    },
+    "god_mode_placeholder": {
+      "url": "https://images.unsplash.com/photo-1506126613408-eca07ce68773?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1NTZ8MHwxfHNlYXJjaHwxfHxzcGlyaXR1YWwlMjBtZWRpdGF0aW9uJTIwbmF0dXJlJTIwZGF3bnxlbnwwfHx8fDE3ODE0NjIwNDB8MA&ixlib=rb-4.1.0&q=85",
+      "description": "Woman doing yoga meditation on parquet flooring.",
+      "placement": "Can be used as a placeholder image in the gallery or history section when 'God Mode' / Spiritual content is generated."
+    }
+  },
+  "instructions_to_main_agent": [
+    "Strictly follow the color palette. Do NOT introduce default Tailwind blues or purples.",
+    "Use pure HTML/Tailwind for the landing page to create an asymmetrical, editorial layout. Do not use restrictive Shadcn cards for marketing.",
+    "For the Dashboard, implement a cardless layout. Group sections using flat backgrounds and 1px solid borders.",
+    "Implement Shadcn UI for Tabs, Select (for Deity selector), Dropdown Menu (for image actions), and Dialog (for image preview).",
+    "Customize Shadcn components to remove rounded corners (`rounded-none` or max `rounded-sm`) and drop shadows, replacing them with the defined earthy border colors.",
+    "Ensure the HTML code preview uses the 'mono' font family and has a dark/high-contrast theme inverted from the base for readability.",
+    "All interactive and key informational elements MUST include a `data-testid` attribute in kebab-case."
+  ],
+  "data_testid_conventions": {
+    "buttons": "e.g., data-testid='generate-content-button', data-testid='download-image-button'",
+    "inputs": "e.g., data-testid='keyword-input', data-testid='language-select'",
+    "toggles": "e.g., data-testid='god-mode-toggle'",
+    "tabs": "e.g., data-testid='tab-article', data-testid='tab-quotes'",
+    "cards": "e.g., data-testid='quote-card-0', data-testid='image-gallery-item-2'"
+  }
+}

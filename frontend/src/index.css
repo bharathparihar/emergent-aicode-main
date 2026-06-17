@@ -1,0 +1,146 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import url("https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,400;1,500&family=Outfit:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Noto+Serif+Devanagari:wght@400;500;600&display=swap");
+
+:root {
+  --bg: #fdfbf7;
+  --surface: #f6f3eb;
+  --surface-alt: #ffffff;
+  --border: #eae5d9;
+  --border-hover: #d5cebb;
+  --text: #1a1a1a;
+  --text-2: #4a4a4a;
+  --text-3: #827e76;
+  --accent: #c05a44;
+  --accent-hover: #a64a36;
+  --accent-2: #2b4c3e;
+  --gold: #d4af37;
+  --gold-soft: #fcf9f2;
+}
+
+html, body, #root {
+  background: var(--bg);
+  color: var(--text);
+  font-family: "Outfit", sans-serif;
+  font-weight: 300;
+  -webkit-font-smoothing: antialiased;
+}
+
+.font-serif-display {
+  font-family: "Cormorant Garamond", serif;
+}
+.font-mono-ui {
+  font-family: "JetBrains Mono", monospace;
+}
+.font-hindi {
+  font-family: "Noto Serif Devanagari", "Cormorant Garamond", serif;
+}
+
+@layer base {
+  :root {
+    --background: 39 50% 98%;
+    --foreground: 0 0% 10%;
+    --card: 0 0% 100%;
+    --card-foreground: 0 0% 10%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 0 0% 10%;
+    --primary: 11 49% 51%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 41 31% 92%;
+    --secondary-foreground: 0 0% 10%;
+    --muted: 41 31% 92%;
+    --muted-foreground: 28 6% 49%;
+    --accent: 41 31% 92%;
+    --accent-foreground: 0 0% 10%;
+    --destructive: 9 53% 47%;
+    --destructive-foreground: 0 0% 100%;
+    --border: 40 26% 88%;
+    --input: 40 26% 88%;
+    --ring: 11 49% 51%;
+    --radius: 0;
+  }
+}
+
+@layer base {
+  * { @apply border-border; }
+  body { @apply bg-background text-foreground; }
+}
+
+/* Custom utility classes following design tokens */
+.panel {
+  background: var(--surface-alt);
+  border: 1px solid var(--border);
+}
+.panel-tinted {
+  background: var(--surface);
+  border: 1px solid var(--border);
+}
+.btn-primary {
+  background: var(--accent);
+  color: white;
+  padding: 0.75rem 1.5rem;
+  border: 1px solid var(--accent);
+  transition: background-color 0.2s ease;
+  font-weight: 500;
+}
+.btn-primary:hover { background: var(--accent-hover); }
+.btn-primary:disabled { opacity: 0.6; cursor: not-allowed; }
+.btn-secondary {
+  background: transparent;
+  color: var(--text);
+  padding: 0.75rem 1.5rem;
+  border: 1px solid var(--border);
+  transition: all 0.2s ease;
+  font-weight: 500;
+}
+.btn-secondary:hover {
+  background: var(--surface);
+  border-color: var(--border-hover);
+}
+.label-eyebrow {
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--text-3);
+}
+.tag-chip {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.25rem 0.75rem;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  font-size: 0.85rem;
+  color: var(--text-2);
+  border-radius: 9999px;
+  transition: all 0.2s ease;
+  cursor: default;
+}
+.tag-chip:hover { border-color: var(--accent); color: var(--accent); }
+
+/* Stagger fade animation */
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(8px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+.fade-up {
+  animation: fadeUp 0.5s ease-out both;
+}
+
+/* Hide default focus outline on shadcn select */
+[data-radix-collection-item] { outline: none; }
+
+/* Grainy texture (subtle) on landing */
+.grain {
+  position: relative;
+}
+.grain::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  opacity: 0.06;
+  background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='160' height='160'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' stitchTiles='stitch'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>");
+}
