@@ -7,8 +7,8 @@ services:
     rootDir: backend
     envVars:
       - key: DATABASE_URL
-        sync: true
+        sync: false
       - key: EMERGENT_LLM_KEY
-        sync: true
+        sync: false
       - key: CORS_ORIGINS
-        sync: true
+        sync: false
